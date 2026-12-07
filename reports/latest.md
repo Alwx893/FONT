@@ -1,37 +1,40 @@
-# 🎬 Утренний отчёт по Instagram Reels — 06.12.2026
+# 🎬 Утренний отчёт по Instagram Reels — 07.12.2026
 
 Темы: книги, успех, предпринимательство (англоязычные ролики).
 Только авторы до 1.0 млн подписчиков — ловим ролики,
 которые разогнал алгоритм, а не собственная аудитория канала.
 Только свежие ролики — не старше 7 дн. «×аудитория» — во сколько раз просмотры превысили число подписчиков.
-Данные сняты 06.12.2026 12:39 UTC.
+Данные сняты 07.12.2026 14:15 UTC.
 
-## 🏆 Пробили 1 млн просмотров — 2 шт.
+## 🏆 Пробили 1 млн просмотров — 3 шт.
 
 Отсортировано по скорости набора первого миллиона (быстрые сверху).
 
 | # | До 1 млн | Точность | Тема | Просмотры | Подписчики | ×аудитория | Автор | Ролик |
 |---|----------|----------|------|-----------|------------|------------|-------|-------|
-| 1 | **8 ч** | ≈ оценка | 🏔️ Успех | 11.3 млн | 21 тыс | **×543** | @mindmotion02 | [100 Days of Cold Showers. One Different Minds…](https://www.instagram.com/reel/Dgc4006t5OZ/) |
-| 2 | **25 ч** | ≈ оценка | 📚 Книги | 4.6 млн | 9 тыс | **×497** | @avelunaofficial | [🎁📚 Comment “ERGO” if you want your reading pi…](https://www.instagram.com/reel/DgaowiPMofc/) |
+| 1 | **10 ч** | ≈ оценка | 🏔️ Успех | 11.7 млн | 21 тыс | **×560** | @mindmotion02 | [100 Days of Cold Showers. One Different Minds…](https://www.instagram.com/p/Dgc4006t5OZ/) |
+| 2 | **30 ч** | ≈ оценка | 📚 Книги | 4.7 млн | 162 тыс | **×29** | @gary_turk | [Weird books you can read in one sitting 📚 Fea…](https://www.instagram.com/reel/DgVjtRSqx1j/) |
+| 3 | **30 ч** | ≈ оценка | 📚 Книги | 4.6 млн | 9 тыс | **×504** | @avelunaofficial | [🎁📚 Comment “ERGO” if you want your reading pi…](https://www.instagram.com/p/DgaowiPMofc/) |
 
-## 🚀 На подлёте к миллиону — 1 шт.
+## 🚀 На подлёте к миллиону — 2 шт.
 
 Ролики моложе 7 дн. с 100 тыс+ просмотров и темпом от 10 тыс/час. Прогноз — при сохранении темпа.
 
 | # | Прогноз до 1 млн | Тема | Просмотры | Подписчики | ×аудитория | В час | Автор | Ролик |
 |---|------------------|------|-----------|------------|------------|-------|-------|-------|
-| 1 | ~6.2 дн | 📚 Книги | 707 тыс | 4 тыс | ×185 | 7 тыс | @sleeppssy | [Comment “Cloud” if you want one 📚☁️ #BookTok …](https://www.instagram.com/reel/Dgbo6OhxzRb/) |
+| 1 | ~7.1 дн | 📚 Книги | 765 тыс | 4 тыс | ×201 | 6 тыс | @sleeppssy | [Comment “Cloud” if you want one 📚☁️ #BookTok …](https://www.instagram.com/p/Dgbo6OhxzRb/) |
+| 2 | ~9.1 дн | 📚 Книги | 409 тыс | 6 тыс | ×66 | 5 тыс | @madelinesbookclub | [Sci-Fi starter pack is here!!!! 🧬 🤖 👩‍🚀 Have …](https://www.instagram.com/reel/DggA7FfJAxQ/) |
 
-## 🌱 Новые кандидаты в трекинге — 2 шт.
+## 🌱 Новые кандидаты в трекинге — 3 шт.
 
 Свежие ролики малых каналов, за которыми агент следит ежедневно —
 если начнут разгоняться, попадут в разделы выше с замеренной скоростью.
 
 | # | Тема | Просмотры | Подписчики | ×аудитория | В час | Возраст | Автор | Ролик |
 |---|------|-----------|------------|------------|-------|---------|-------|-------|
-| 1 | 🏔️ Успех | 748 тыс | 305 тыс | ×2 | 8 тыс | 3.8 дн | @elisapurrr | [Selfcare morning routine after a rough weeken…](https://www.instagram.com/reel/DgdICXvR3En/) |
-| 2 | 📚 Книги | 50 тыс | 54 тыс | ×1 | 0 тыс | 4.5 дн | @thebeautyandthebookish | [📚 12 books that have forever altered me… Thes…](https://www.instagram.com/reel/DgbTkzTptj6/) |
+| 1 | 💼 Бизнес | 65 тыс | 20 тыс | ×3 | 1 тыс | 3.9 дн | @jirogo | [@heimarestaurant - 📍Vesterbrogade 148E ¦ Rekl…](https://www.instagram.com/reel/DgfqKhNxpeo/) |
+| 2 | 📚 Книги | 60 тыс | 54 тыс | ×1 | 0 тыс | 5.6 дн | @thebeautyandthebookish | [📚 12 books that have forever altered me… Thes…](https://www.instagram.com/p/DgbTkzTptj6/) |
+| 3 | 💼 Бизнес | 126 тыс | 120 тыс | ×1 | 1 тыс | 3.7 дн | @gab.10x | [you don’t need anything special to launch a p…](https://www.instagram.com/reel/DggMMjUpk3m/) |
 
 ---
 
