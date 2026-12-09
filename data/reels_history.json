@@ -1,16 +1,4 @@
 {
- "DfhmJ5AE_U9": {
-  "post_ts": "2026-11-09T15:00:47+00:00",
-  "snapshots": [
-   [
-    "2026-11-10T11:48:39.619515+00:00",
-    3893
-   ]
-  ],
-  "category": "books",
-  "author": "foundationforinnerpeace",
-  "followers": 22992
- },
  "DfdK_ERyBhl": {
   "post_ts": "2026-11-09T18:48:40+00:00",
   "snapshots": [
@@ -95,30 +83,6 @@
   "author": "aliyahlilian.co",
   "followers": 9641
  },
- "DfhyaCLocv0": {
-  "post_ts": "2026-11-09T16:44:31+00:00",
-  "snapshots": [
-   [
-    "2026-11-10T11:48:39.619515+00:00",
-    2016
-   ]
-  ],
-  "category": "success",
-  "author": "charliehopperhome",
-  "followers": 37634
- },
- "DfhLjp_JEYl": {
-  "post_ts": "2026-11-09T11:07:27+00:00",
-  "snapshots": [
-   [
-    "2026-11-10T11:48:39.619515+00:00",
-    3051
-   ]
-  ],
-  "category": "success",
-  "author": "lifewithruzi",
-  "followers": 6116
- },
  "DfiNGKYvwje": {
   "post_ts": "2026-11-09T20:39:30+00:00",
   "snapshots": [
@@ -155,18 +119,6 @@
   "author": "emma.kadoora",
   "followers": 9451
  },
- "DffD2p7x-5w": {
-  "post_ts": "2026-11-08T15:20:08+00:00",
-  "snapshots": [
-   [
-    "2026-11-10T11:48:39.619515+00:00",
-    10101
-   ]
-  ],
-  "category": "success",
-  "author": "kauanabee",
-  "followers": 18617
- },
  "DfjDxatOjRm": {
   "post_ts": "2026-11-10T04:35:29+00:00",
   "snapshots": [
@@ -186,26 +138,6 @@
   "category": "success",
   "author": "tommy_atanassov",
   "followers": 34985
- },
- "DfgBKiuoS9d": {
-  "post_ts": "2026-11-09T00:14:54+00:00",
-  "snapshots": [
-   [
-    "2026-11-11T11:28:16.140112+00:00",
-    997086
-   ],
-   [
-    "2026-11-12T11:53:13.680690+00:00",
-    1147518
-   ],
-   [
-    "2026-11-13T11:37:04.825172+00:00",
-    1268399
-   ]
-  ],
-  "category": "success",
-  "author": "omikko12",
-  "followers": 47113
  },
  "DfVZkAIxKZN": {
   "post_ts": "2026-11-10T19:22:17+00:00",
@@ -315,38 +247,6 @@
   "author": "lift.offlimits",
   "followers": 277378
  },
- "DfhYvwSS9lw": {
-  "post_ts": "2026-11-09T13:00:03+00:00",
-  "snapshots": [
-   [
-    "2026-11-12T11:53:13.680690+00:00",
-    81730
-   ],
-   [
-    "2026-11-13T11:37:04.825172+00:00",
-    84549
-   ]
-  ],
-  "category": "success",
-  "author": "things__explained",
-  "followers": 489167
- },
- "DfgJFVEIkMi": {
-  "post_ts": "2026-11-09T01:23:52+00:00",
-  "snapshots": [
-   [
-    "2026-11-12T11:53:13.680690+00:00",
-    1646175
-   ],
-   [
-    "2026-11-13T11:37:04.825172+00:00",
-    1752641
-   ]
-  ],
-  "category": "success",
-  "author": "elitedatingsecrets",
-  "followers": 20322
- },
  "DfkiJiRgc4y": {
   "post_ts": "2026-11-10T18:19:27+00:00",
   "snapshots": [
@@ -363,22 +263,6 @@
   "author": "pathlightvisuals",
   "followers": 40840
  },
- "Dfgt-JSDAii": {
-  "post_ts": "2026-11-09T07:00:46+00:00",
-  "snapshots": [
-   [
-    "2026-11-12T11:53:13.680690+00:00",
-    15878022
-   ],
-   [
-    "2026-11-13T11:37:04.825172+00:00",
-    16376850
-   ]
-  ],
-  "category": "success",
-  "author": "blipmindset",
-  "followers": 11673
- },
  "DfmgOVLIX_T": {
   "post_ts": "2026-11-11T12:42:59+00:00",
   "snapshots": [
@@ -390,18 +274,6 @@
   "category": "success",
   "author": "fabikempter",
   "followers": 78784
- },
- "DfhlkswJmGr": {
-  "post_ts": "2026-11-09T14:56:16+00:00",
-  "snapshots": [
-   [
-    "2026-11-13T11:37:04.825172+00:00",
-    42490
-   ]
-  ],
-  "category": "books",
-  "author": "nicole.r.spencer",
-  "followers": 24741
  },
  "Dfo4iukOuAX": {
   "post_ts": "2026-11-12T10:53:40+00:00",
@@ -517,6 +389,10 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     819533
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    845485
    ]
   ],
   "category": "success",
@@ -533,6 +409,10 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     430923
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    449293
    ]
   ],
   "category": "books",
@@ -561,6 +441,10 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     67450
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    68987
    ]
   ],
   "category": "entrepreneurship",
@@ -577,6 +461,10 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     132977
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    139375
    ]
   ],
   "category": "entrepreneurship",
@@ -589,11 +477,15 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     2628
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    2700
    ]
   ],
   "category": "books",
   "author": "nevemistry",
-  "followers": 8863
+  "followers": 8876
  },
  "Dgr2SNTCbLE": {
   "post_ts": "2026-12-08T11:02:20+00:00",
@@ -625,6 +517,10 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     923844
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    1007735
    ]
   ],
   "category": "entrepreneurship",
@@ -637,10 +533,62 @@
    [
     "2026-12-08T14:56:05.675512+00:00",
     435161
+   ],
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    441517
    ]
   ],
   "category": "entrepreneurship",
   "author": "jacob.scruggmp4",
   "followers": 260864
+ },
+ "Dgu11KeqKoG": {
+  "post_ts": "2026-12-09T15:00:34+00:00",
+  "snapshots": [
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    1429
+   ]
+  ],
+  "category": "books",
+  "author": "taylorsmagicbookshelf",
+  "followers": 7852
+ },
+ "Dgtf0eANsSn": {
+  "post_ts": "2026-12-09T02:25:13+00:00",
+  "snapshots": [
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    42714
+   ]
+  ],
+  "category": "success",
+  "author": "na.yjun",
+  "followers": 96427
+ },
+ "DguwIAlMO0s": {
+  "post_ts": "2026-12-09T14:05:06+00:00",
+  "snapshots": [
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    237
+   ]
+  ],
+  "category": "success",
+  "author": "auth.entically_m",
+  "followers": 93
+ },
+ "DglDNzovwGG": {
+  "post_ts": "2026-12-05T19:41:42+00:00",
+  "snapshots": [
+   [
+    "2026-12-09T17:24:04.389750+00:00",
+    225018
+   ]
+  ],
+  "category": "entrepreneurship",
+  "author": "createwithrenae",
+  "followers": 27779
  }
 }

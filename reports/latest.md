@@ -1,45 +1,43 @@
-# 🎬 Утренний отчёт по Instagram Reels — 08.12.2026
+# 🎬 Утренний отчёт по Instagram Reels — 09.12.2026
 
 Темы: книги, успех, предпринимательство (англоязычные ролики).
 Только авторы до 1.0 млн подписчиков — ловим ролики,
 которые разогнал алгоритм, а не собственная аудитория канала.
 Только свежие ролики — не старше 7 дн. «×аудитория» — во сколько раз просмотры превысили число подписчиков.
-Данные сняты 08.12.2026 14:56 UTC.
+Данные сняты 09.12.2026 17:24 UTC.
 
-## 🏆 Пробили 1 млн просмотров — 2 шт.
+## 🏆 Пробили 1 млн просмотров — 1 шт.
 
 Отсортировано по скорости набора первого миллиона (быстрые сверху).
 
 | # | До 1 млн | Точность | Тема | Просмотры | Подписчики | ×аудитория | Автор | Ролик |
 |---|----------|----------|------|-----------|------------|------------|-------|-------|
-| 1 | **12 ч** | ≈ оценка | 🏔️ Успех | 11.8 млн | 21 тыс | **×569** | @mindmotion02 | [100 Days of Cold Showers. One Different Minds…](https://www.instagram.com/p/Dgc4006t5OZ/) |
-| 2 | **35 ч** | ≈ оценка | 📚 Книги | 4.6 млн | 9 тыс | **×502** | @avelunaofficial | [🎁📚 Comment “ERGO” if you want your reading pi…](https://www.instagram.com/reel/DgaowiPMofc/) |
+| 1 | **2.5 дн** | ✅ замерено | 💼 Бизнес | 1.0 млн | 8 тыс | **×125** | @kalevids.mp4 | [usa every HOUR of your day is important!!🇺🇸 #…](https://www.instagram.com/p/DgoholKJDkn/) |
 
-## 🚀 На подлёте к миллиону — 5 шт.
+## 🚀 На подлёте к миллиону — 2 шт.
 
 Ролики моложе 7 дн. с 100 тыс+ просмотров и темпом от 10 тыс/час. Прогноз — при сохранении темпа.
 
 | # | Прогноз до 1 млн | Тема | Просмотры | Подписчики | ×аудитория | В час | Автор | Ролик |
 |---|------------------|------|-----------|------------|------------|-------|-------|-------|
-| 1 | ~38 ч | 💼 Бизнес | 924 тыс | 8 тыс | ×114 | 26 тыс | @kalevids.mp4 | [usa every HOUR of your day is important!!🇺🇸 #…](https://www.instagram.com/reel/DgoholKJDkn/) |
-| 2 | ~44 ч | 🏔️ Успех | 662 тыс | 6 тыс | ×120 | 23 тыс | @aokosboringlife | [That’s how it goes✨👀 #life](https://www.instagram.com/reel/DgpI_UOhIOy/) |
-| 3 | ~4.0 дн | 💼 Бизнес | 435 тыс | 261 тыс | ×2 | 10 тыс | @jacob.scruggmp4 | [this is still one of the best kept secrets of…](https://www.instagram.com/reel/Dgl8gE3s9bz/) |
-| 4 | ~7.5 дн | 📚 Книги | 863 тыс | 4 тыс | ×219 | 6 тыс | @sleeppssy | [Comment “Cloud” if you want one 📚☁️ #BookTok …](https://www.instagram.com/reel/Dgbo6OhxzRb/) |
-| 5 | ~11.0 дн | 📚 Книги | 431 тыс | 6 тыс | ×70 | 4 тыс | @madelinesbookclub | [Sci-Fi starter pack is here!!!! 🧬 🤖 👩‍🚀 Have …](https://www.instagram.com/p/DggA7FfJAxQ/) |
+| 1 | ~13.0 дн | 📚 Книги | 449 тыс | 6 тыс | ×73 | 3 тыс | @madelinesbookclub | [Sci-Fi starter pack is here!!!! 🧬 🤖 👩‍🚀 Have …](https://www.instagram.com/p/DggA7FfJAxQ/) |
+| 2 | ~17.4 дн | 💼 Бизнес | 225 тыс | 28 тыс | ×8 | 2 тыс | @createwithrenae | [Comment “LINK” for the full guide #ChatGPT #A…](https://www.instagram.com/reel/DglDNzovwGG/) |
 
-## 🌱 Новые кандидаты в трекинге — 6 шт.
+## 🌱 Новые кандидаты в трекинге — 8 шт.
 
 Свежие ролики малых каналов, за которыми агент следит ежедневно —
 если начнут разгоняться, попадут в разделы выше с замеренной скоростью.
 
 | # | Тема | Просмотры | Подписчики | ×аудитория | В час | Возраст | Автор | Ролик |
 |---|------|-----------|------------|------------|-------|---------|-------|-------|
-| 1 | 💼 Бизнес | 67 тыс | 20 тыс | ×3 | 1 тыс | 4.9 дн | @jirogo | [@heimarestaurant - 📍Vesterbrogade 148E ¦ Rekl…](https://www.instagram.com/p/DgfqKhNxpeo/) |
-| 2 | 🏔️ Успех | 820 тыс | 305 тыс | ×3 | 6 тыс | 5.9 дн | @elisapurrr | [Selfcare morning routine after a rough weeken…](https://www.instagram.com/reel/DgdICXvR3En/) |
-| 3 | 📚 Книги | 67 тыс | 55 тыс | ×1 | 0 тыс | 6.6 дн | @thebeautyandthebookish | [📚 12 books that have forever altered me… Thes…](https://www.instagram.com/reel/DgbTkzTptj6/) |
-| 4 | 💼 Бизнес | 133 тыс | 120 тыс | ×1 | 1 тыс | 4.7 дн | @gab.10x | [you don’t need anything special to launch a p…](https://www.instagram.com/p/DggMMjUpk3m/) |
-| 5 | 📚 Книги | 3 тыс | 9 тыс | ×0 | 0 тыс | 5.0 дн | @nevemistry | [these books truly changed my year🥹📚🤍✨ #bookto…](https://www.instagram.com/reel/DgfelvDKFPa/) |
-| 6 | 🏔️ Успех | 0 тыс | 4 тыс | ×0 | 0 тыс | 4 ч | @liviapiotroww | [Morning routine #longevity #forever24 #beauty…](https://www.instagram.com/reel/Dgr2SNTCbLE/) |
+| 1 | 💼 Бизнес | 69 тыс | 20 тыс | ×3 | 0 тыс | 6.0 дн | @jirogo | [@heimarestaurant - 📍Vesterbrogade 148E ¦ Rekl…](https://www.instagram.com/p/DgfqKhNxpeo/) |
+| 2 | 🏔️ Успех | 845 тыс | 305 тыс | ×3 | 5 тыс | 7.0 дн | @elisapurrr | [Selfcare morning routine after a rough weeken…](https://www.instagram.com/p/DgdICXvR3En/) |
+| 3 | 🏔️ Успех | 0 тыс | 0 тыс | ×3 | 0 тыс | 3 ч | @auth.entically_m | [Cosy morning vlog x](https://www.instagram.com/reel/DguwIAlMO0s/) |
+| 4 | 💼 Бизнес | 442 тыс | 261 тыс | ×2 | 5 тыс | 3.6 дн | @jacob.scruggmp4 | [this is still one of the best kept secrets of…](https://www.instagram.com/p/Dgl8gE3s9bz/) |
+| 5 | 💼 Бизнес | 139 тыс | 120 тыс | ×1 | 1 тыс | 5.8 дн | @gab.10x | [you don’t need anything special to launch a p…](https://www.instagram.com/p/DggMMjUpk3m/) |
+| 6 | 🏔️ Успех | 43 тыс | 96 тыс | ×0 | 3 тыс | 15 ч | @na.yjun | [2027 is the year to become your best self 🤝](https://www.instagram.com/reel/Dgtf0eANsSn/) |
+| 7 | 📚 Книги | 3 тыс | 9 тыс | ×0 | 0 тыс | 6.1 дн | @nevemistry | [these books truly changed my year🥹📚🤍✨ #bookto…](https://www.instagram.com/reel/DgfelvDKFPa/) |
+| 8 | 📚 Книги | 1 тыс | 8 тыс | ×0 | 1 тыс | 2 ч | @taylorsmagicbookshelf | [There are SO many books that have changed me.…](https://www.instagram.com/reel/Dgu11KeqKoG/) |
 
 ---
 
